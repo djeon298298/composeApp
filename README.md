@@ -16,7 +16,7 @@
 ---
 
 ## 🃏 W04 - 소개 카드
-<img src="https://github.com/user-attachments/assets/99ec1293-376f-429a-873c-e2ada927d0c6" width="250" />
+
 
 **기능**  
 - 나를 소개하는 카드 앱  
